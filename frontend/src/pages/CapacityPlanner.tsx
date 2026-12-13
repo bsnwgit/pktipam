@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { api, CapacityCandidate, Subnet } from '../api/client'
 
-const inp = 'w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-sky-500'
+const inp = 'w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-hidden focus:border-sky-500'
 
 function ReserveModal({ candidate, onClose, onSaved }: { candidate: CapacityCandidate; onClose: () => void; onSaved: () => void }) {
   const [description, setDescription] = useState('')
@@ -102,12 +102,12 @@ export default function CapacityPlanner() {
         <div>
           <label className="text-xs text-white block mb-1">Hosts needed</label>
           <input type="number" min={1} value={hostCount} onChange={e => setHostCount(Number(e.target.value))} required
-            className="bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-white w-32 focus:outline-none focus:border-sky-500" />
+            className="bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-white w-32 focus:outline-hidden focus:border-sky-500" />
         </div>
         <div>
           <label className="text-xs text-white block mb-1">Growth buffer %</label>
           <input type="number" min={0} value={bufferPct} onChange={e => setBufferPct(Number(e.target.value))}
-            className="bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-white w-32 focus:outline-none focus:border-sky-500" />
+            className="bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-white w-32 focus:outline-hidden focus:border-sky-500" />
         </div>
         <div>
           <label className="text-xs text-white block mb-1">Search within</label>
