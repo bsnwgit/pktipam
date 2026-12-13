@@ -162,6 +162,7 @@ pktsnmp's own inventory via `pktsnmp_suite`. See
 - Python 3.10+
 - Node.js + npm (only needed to build the frontend — see
   [Frontend Build & Deploy](#frontend-build--deploy))
+- Browser: Safari 16.4+, Chrome 111+ or Firefox 128+ (required by Tailwind CSS 4)
 
 Key Python dependencies (see `requirements.txt` for the full pinned list):
 FastAPI/uvicorn, aiosqlite, `python3-saml` (SSO), `cryptography` (Fernet
